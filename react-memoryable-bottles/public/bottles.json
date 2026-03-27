@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask Standard",
+    "brand": "Hydro Flask",
+    "capacity_ml": 621,
+    "material": "Stainless Steel",
+    "price": 32.95,
+    "color": "Black",
+    "insulated": true,
+    "weight_g": 350,
+    "lifespan_years": 10,
+    "image_url": "https://example.com/images/hydro_flask_standard.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Nalgene Wide Mouth",
+    "brand": "Nalgene",
+    "capacity_ml": 1000,
+    "material": "BPA-Free Plastic",
+    "price": 12.99,
+    "color": "Blue",
+    "insulated": false,
+    "weight_g": 150,
+    "lifespan_years": 5,
+    "image_url": "https://example.com/images/nalgene_wide_mouth.jpg"
+  },
+  {
+    "id": 3,
+    "name": "CamelBak Eddy+",
+    "brand": "CamelBak",
+    "capacity_ml": 750,
+    "material": "Tritan Plastic",
+    "price": 15.00,
+    "color": "Green",
+    "insulated": false,
+    "weight_g": 200,
+    "lifespan_years": 5,
+    "image_url": "https://example.com/images/camelbak_eddy_plus.jpg"
+  },
+  {
+    "id": 4,
+    "name": "S'well Bottle",
+    "brand": "S'well",
+    "capacity_ml": 500,
+    "material": "Stainless Steel",
+    "price": 25.00,
+    "color": "White",
+    "insulated": true,
+    "weight_g": 300,
+    "lifespan_years": 10,
+    "image_url": "https://example.com/images/swell_bottle.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Contigo Autoseal Chill",
+    "brand": "Contigo",
+    "capacity_ml": 590,
+    "material": "Stainless Steel",
+    "price": 20.50,
+    "color": "Silver",
+    "insulated": true,
+    "weight_g": 320,
+    "lifespan_years": 8,
+    "image_url": "https://example.com/images/contigo_autoseal_chill.jpg"
+  }
+]
