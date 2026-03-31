@@ -9,7 +9,6 @@ function App() {
     <>
       <h1>Buying Awesome Water Bottles</h1>
       <Suspense fallback={<h3>Loading...</h3>}>
-      
         <Bottles bottlesPromise={bottlesPromise}></Bottles>
       </Suspense>
     </>
